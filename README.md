@@ -27,7 +27,7 @@ My long-term goal is to research, design, and develop AI models of my own.
 
 **AI & Machine Learning**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-7057C8?style=flat) ![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-11557C?style=flat) ![AI Agents](https://img.shields.io/badge/AI_Agents-00695C?style=flat) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189A23?style=flat&logo=xgboost&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat&logo=lightgbm&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-7057C8.svg?style=flat) ![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-11557C?style=flat) ![AI Agents](https://img.shields.io/badge/AI_Agents-00695C?style=flat) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189A23?style=flat&logo=xgboost&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat&logo=lightgbm&logoColor=white)
 
 **Data Analysis**
 
