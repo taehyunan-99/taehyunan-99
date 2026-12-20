@@ -60,4 +60,4 @@ print("Always Learning, Always Improving!")
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=220&lines=Contact+Me)](https://git.io/typing-svg)
 
 <!-- 연락처 배지들: GitHub 메인 프로필과 Velog 블로그 -->
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rapael817@naver.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/taehyunan-99) [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat&logo=velog&logoColor=white)](https://velog.io/@taehyunan817/posts)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rapael817@naver.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/taehyunan-99) [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat&logo=velog&logoColor=white)](https://velog.io/@taehyunan817/posts) [![AI Articles](https://img.shields.io/badge/AI%20Articles-7057C8?style=flat)](https://ai-structure-notes.netlify.app)
